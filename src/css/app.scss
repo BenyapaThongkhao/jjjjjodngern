@@ -1,1 +1,74 @@
-// app global css
+body {
+  font-family:
+    'Mali',
+    'Nunito',
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+  background-color: #f7f6f2;
+  color: #16241e;
+  overflow-x: hidden;
+}
+
+.money-num {
+  font-family: 'Nunito', 'Mali', sans-serif;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.01em;
+}
+
+.soft-card {
+  border-radius: 22px;
+  border: 1px solid #eceae2;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(22, 36, 30, 0.04);
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.soft-card:hover {
+  box-shadow: 0 14px 34px rgba(27, 107, 80, 0.08);
+}
+
+.stat-card {
+  border-radius: 22px;
+  border: 1px solid transparent;
+  box-shadow: 0 10px 28px rgba(22, 36, 30, 0.04);
+}
+
+.stat-income {
+  background: linear-gradient(135deg, #f0f9f4 0%, #dcf2e7 100%);
+  border-color: #bce3cf;
+}
+
+.stat-expense {
+  background: linear-gradient(135deg, #fff8f3 0%, #ffedd5 100%);
+  border-color: #fed7aa;
+}
+
+.stat-balance {
+  background: linear-gradient(135deg, #fbf8ef 0%, #f5ebd1 100%);
+  border-color: #e7d19c;
+}
+
+.gold-pill {
+  background: linear-gradient(135deg, #d4a34b 0%, #b88428 100%);
+  color: #ffffff;
+}
+
+.emerald-hero {
+  background: linear-gradient(135deg, #1b6b50 0%, #134e3a 100%);
+  color: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 14px 32px rgba(27, 107, 80, 0.22);
+}
+
+.emoji-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+}
