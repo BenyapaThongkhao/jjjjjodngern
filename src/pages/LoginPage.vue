@@ -14,7 +14,7 @@
         </div>
         <div class="text-h5 text-weight-bold text-dark">{{ appTitle }}</div>
         <div class="text-body2 text-grey-6 q-mt-xs">
-          จัดการรายรับ–รายจ่ายและวางแผนการออมอย่างลงตัว
+          จัดการรายรับ–รายจ่าย
         </div>
       </q-card-section>
 
