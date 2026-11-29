@@ -83,7 +83,7 @@ const $q = useQuasar()
 const router = useRouter()
 const authStore = useAuthStore()
 const drawerOpen = ref(false)
-const appTitle = import.meta.env.QCLI_APP_TITLE || 'MoneyFlow'
+const appTitle = import.meta.env.QCLI_APP_TITLE || 'jodngern'
 
 const onLogout = () => {
   $q.dialog({

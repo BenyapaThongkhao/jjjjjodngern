@@ -1,8 +1,8 @@
 {
-  "name": "moneyflow",
+  "name": "jodngern",
   "version": "0.0.1",
   "description": "A Quasar Project",
-  "productName": "MoneyFlow",
+  "productName": "jodngern",
   "author": "BenyapaThongkhao <6730611009@psu.ac.th>",
   "type": "module",
   "private": true,
